@@ -12,7 +12,7 @@ permissions:
 jobs:
   actual:
     runs-on: windows-2025
-    timeout-minutes: 30
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -35,12 +35,12 @@ jobs:
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh run watch 51169511443 --repo jab098/hyperbox --exit-status --interval 15
+        run: gh run watch 51174330474 --repo jab098/hyperbox --exit-status --interval 15
       - name: Download compiled patched Qt Quick
         uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 51169511443
+          run-id: 51174330474
           name: qtquick-windows-grayscale-candidate
           path: candidate
       - name: Verify exact candidate checksum
