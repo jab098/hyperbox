@@ -49,11 +49,11 @@ for font in sorted((ROOT / "crates/ui/fonts").glob("Geist-*.ttf")):
 
 SIZES = [12, 13, 14, 16, 17, 20]
 MODES = ["native-default", "native-no-hinting", "native-untranslated", "qt", "curve"]
-CELL_W, CELL_H, TOP = 136, 38, 25
+CELL_W, CELL_H, TOP = 100, 38, 25
 QML = """import QtQuick
 import Hyperbox.Ui
 Rectangle {
-    width: 680
+    width: 500
     height: 253
     color: "#222222"
     property var modes: ["native-default", "native-no-hinting", "native-untranslated", "qt", "curve"]
@@ -61,7 +61,7 @@ Rectangle {
     Repeater {
         model: 5
         Text {
-            x: index * 136 + 7; y: 5
+            x: index * 100 + 7; y: 5
             font.pixelSize: 10; color: "#aaaaaa"
             renderType: Text.CurveRendering
             text: modes[index]
@@ -74,9 +74,9 @@ Rectangle {
             required property int index
             readonly property int col: index % 5
             readonly property int row: Math.floor(index / 5)
-            x: col * 136
+            x: col * 100
             y: 25 + row * 38
-            width: 136; height: 38
+            width: 100; height: 38
             QtObject {
                 id: sampleStyle
                 property font font: Qt.font({family: "Geist", pixelSize: sizes[cell.row], weight: 400})
@@ -86,14 +86,14 @@ Rectangle {
                 visible: parent.col !== 2
                 x: 7; anchors.verticalCenter: parent.verticalCenter
                 style: sampleStyle
-                text: "Drafts Inbox"
+                text: "Drafts"
                 font.hintingPreference: parent.col === 1 ? Font.PreferNoHinting : Font.PreferDefaultHinting
                 renderType: parent.col === 3 ? Text.QtRendering : parent.col === 4 ? Text.CurveRendering : Text.NativeRendering
             }
             Text {
                 visible: parent.col === 2
                 x: 7; anchors.verticalCenter: parent.verticalCenter
-                text: "Drafts Inbox"
+                text: "Drafts"
                 font: sampleStyle.font
                 lineHeight: sampleStyle.lineHeight
                 lineHeightMode: Text.FixedHeight
@@ -148,11 +148,14 @@ with tempfile.TemporaryDirectory() as directory:
             "smoothing_type": smoothing_type.value, "engine": args.engine,
             "requested_scale": args.scale, "window_dpr": view.devicePixelRatio(),
             "graphics_api": str(view.rendererInterface().graphicsApi())}
+    view_dpr = view.devicePixelRatio()
     view.close()
     del view
 
 im = Image.open(path).convert("RGB")
-ratio = im.width / 680
+ratio = im.width / 500
+if abs(ratio - view_dpr) > 0.02:
+    raise RuntimeError(f"Capture clipped: {im.size}, expected DPR {view_dpr}")
 meta["image_size"] = list(im.size)
 meta["pixel_ratio_from_capture"] = ratio
 metrics = []
@@ -160,7 +163,7 @@ for row, size in enumerate(SIZES):
     for col, mode in enumerate(MODES):
         box = tuple(round(x * ratio) for x in (CELL_W * col, TOP + CELL_H * row,
                     CELL_W * (col + 1), TOP + CELL_H * (row + 1)))
-        pixels = list(im.crop(box).getdata())
+        pixels = list(im.crop(box).get_flattened_data())
         ink = [px for px in pixels if max(abs(v - 34) for v in px) > 15]
         if len(ink) < 50:
             raise RuntimeError(f"No reliable text in {size=} {mode=} {box=}")
