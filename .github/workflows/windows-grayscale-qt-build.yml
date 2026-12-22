@@ -11,7 +11,7 @@ permissions:
 jobs:
   build:
     runs-on: windows-2025
-    timeout-minutes: 35
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -35,11 +35,15 @@ jobs:
       - name: Configure module
         shell: pwsh
         run: |
-          cmake -S D:/qt-declarative -B D:/qt-quick-build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=D:/qt-sdk -DQT_BUILD_TESTS=OFF -DQT_BUILD_EXAMPLES=OFF -DCMAKE_INSTALL_PREFIX=D:/qt-quick-install
+          # The official QtGui enables Vulkan. QtGui's public QRhi declarations
+          # require Vulkan headers and Qt Quick must compile with them present.
+          git clone --depth 1 --branch v1.4.328 https://github.com/KhronosGroup/Vulkan-Headers.git D:/vulkan-headers
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          cmake -S D:/qt-declarative -B D:/qt-quick-build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=D:/qt-sdk -DQT_BUILD_TESTS=OFF -DQT_BUILD_EXAMPLES=OFF -DCMAKE_INSTALL_PREFIX=D:/qt-quick-install "-DCMAKE_CXX_FLAGS=/ID:/vulkan-headers/include" -DVulkan_INCLUDE_DIR=D:/vulkan-headers/include
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
       - name: Build Qt Quick
         shell: pwsh
-        run: cmake --build D:/qt-quick-build --target Quick --parallel 4
+        run: cmake --build D:/qt-quick-build --target Quick --parallel 6
       - name: Collect candidate DLL
         shell: pwsh
         run: |
