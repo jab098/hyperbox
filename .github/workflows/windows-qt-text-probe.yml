@@ -1,0 +1,36 @@
+name: Windows Qt text rendering diagnostic
+on:
+  push:
+    branches: [investigate/windows-qt-text]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: windows-2025
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install exact Qt version and capture dependencies
+        run: python -m pip install "PySide6-Essentials==6.12.0" Pillow
+      - name: Capture at 100, 150 and 200 percent
+        shell: pwsh
+        run: |
+          foreach ($scale in @("1", "1.5", "2")) {
+            python investigations/windows-qt-text/probe.py --scale $scale --output probe-results
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          }
+          python investigations/windows-qt-text/probe.py --scale 1.5 --smoothing cleartype --output probe-results
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          foreach ($engine in @("freetype", "gdi")) {
+            python investigations/windows-qt-text/probe.py --scale 1.5 --engine $engine --output probe-results
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: qt-text-probe
+          path: probe-results
