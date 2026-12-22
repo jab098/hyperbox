@@ -1,0 +1,49 @@
+qml: PROBE Calendar week hours range 882 type QQuickFlickable("calendarWeekTimeGrid") start 15
+hyperbox.wheel: wheel Qt::ScrollBegin pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventNotSynthesized device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(792,294) dpr=2
+hyperbox.wheel: wheel Qt::ScrollBegin pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventNotSynthesized device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(792,294) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-4) angle=QPoint(0,-8) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(792,294) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-8) angle=QPoint(0,-16) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(792,294) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-10) angle=QPoint(0,-20) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(792,294) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-10) angle=QPoint(0,-20) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(792,294) dpr=2
+qml: PROBE Calendar week hours input=32 travel=80
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-12) angle=QPoint(0,-24) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(792,294) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-10) angle=QPoint(0,-20) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(792,294) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-8) angle=QPoint(0,-16) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(792,294) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-6) angle=QPoint(0,-12) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(792,294) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-4) angle=QPoint(0,-8) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(792,294) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-3) angle=QPoint(0,-6) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(792,294) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-2) angle=QPoint(0,-4) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(792,294) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(792,294) dpr=2
+qml: PROBE Calendar week hours momentum=46 travel=195
+hyperbox.wheel: wheel Qt::ScrollEnd pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(792,294) dpr=2
+hyperbox.wheel: wheel Qt::ScrollEnd pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(792,294) dpr=2
+qml: PROBE Calendar week hours end travel=195
+qml: PROBE Calendar week hours afterEnd=100 extra=28.606055643773885
+qml: PROBE Calendar week hours afterEnd=250 extra=60.08495200506235
+qml: PROBE Calendar week hours afterEnd=500 extra=84.29393633796832
+qml: PROBE Calendar week hours afterEnd=1000 extra=91.1429285892354
+qml: PROBE Mailbox sidebar range 263 type QQuickFlickable() start 15
+hyperbox.wheel: wheel Qt::ScrollBegin pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventNotSynthesized device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(120,238) dpr=2
+hyperbox.wheel: wheel Qt::ScrollBegin pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventNotSynthesized device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(120,238) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-4) angle=QPoint(0,-8) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(120,238) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-8) angle=QPoint(0,-16) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(120,238) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-10) angle=QPoint(0,-20) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(120,238) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-10) angle=QPoint(0,-20) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(120,238) dpr=2
+qml: PROBE Mailbox sidebar input=32 travel=80
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-12) angle=QPoint(0,-24) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(120,238) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-10) angle=QPoint(0,-20) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(120,238) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-8) angle=QPoint(0,-16) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(120,238) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-6) angle=QPoint(0,-12) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(120,238) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-4) angle=QPoint(0,-8) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(120,238) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-3) angle=QPoint(0,-6) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(120,238) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-2) angle=QPoint(0,-4) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(120,238) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(120,238) dpr=2
+qml: PROBE Mailbox sidebar momentum=46 travel=195
+hyperbox.wheel: wheel Qt::ScrollEnd pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(120,238) dpr=2
+hyperbox.wheel: wheel Qt::ScrollEnd pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(120,238) dpr=2
+qml: PROBE Mailbox sidebar end travel=195
+qml: PROBE Mailbox sidebar afterEnd=100 extra=25.602320490048555
+qml: PROBE Mailbox sidebar afterEnd=250 extra=49.54165202608186
+qml: PROBE Mailbox sidebar afterEnd=500 extra=53
+qml: PROBE Mailbox sidebar afterEnd=1000 extra=53
+qml: PROBE DONE

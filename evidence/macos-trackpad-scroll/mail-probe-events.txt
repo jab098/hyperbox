@@ -1,0 +1,302 @@
+qml: PROBE inbox count 50 range 1361
+hyperbox.wheel: wheel Qt::ScrollBegin pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventNotSynthesized device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,290) dpr=2
+hyperbox.wheel: wheel Qt::ScrollBegin pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventNotSynthesized device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,290) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-4) angle=QPoint(0,-8) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,290) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-8) angle=QPoint(0,-16) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,290) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-10) angle=QPoint(0,-20) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,290) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-10) angle=QPoint(0,-20) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,290) dpr=2
+qml: PROBE Inbox list middle fingers lift input=32 travel=80 stretch=0
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-12) angle=QPoint(0,-24) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,290) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-10) angle=QPoint(0,-20) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,290) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-8) angle=QPoint(0,-16) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,290) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-6) angle=QPoint(0,-12) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,290) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-4) angle=QPoint(0,-8) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,290) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-3) angle=QPoint(0,-6) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,290) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-2) angle=QPoint(0,-4) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,290) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,290) dpr=2
+qml: PROBE Inbox list middle last momentum OS momentum=46 travel=195 stretch=0 sinceLift=199
+hyperbox.wheel: wheel Qt::ScrollEnd pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,290) dpr=2
+hyperbox.wheel: wheel Qt::ScrollEnd pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,290) dpr=2
+qml: PROBE Inbox list middle ScrollEnd travel=195 stretch=0
+qml: PROBE Inbox list middle afterEnd=100 travel=227.36039942622463 extra=32.36039942622463 stretch=0
+qml: PROBE Inbox list middle afterEnd=250 travel=255.24767784589244 extra=60.24767784589244 stretch=0
+qml: PROBE Inbox list middle afterEnd=500 travel=279.34060511286924 extra=84.34060511286924 stretch=0
+qml: PROBE Inbox list middle afterEnd=1000 travel=286.15955088646615 extra=91.15955088646615 stretch=0
+qml: PROBE queued archive 25
+qml: PROBE archive count 30 range 755
+hyperbox.wheel: wheel Qt::ScrollBegin pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventNotSynthesized device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollBegin pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventNotSynthesized device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-4) angle=QPoint(0,-8) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-8) angle=QPoint(0,-16) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-10) angle=QPoint(0,-20) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-10) angle=QPoint(0,-20) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+qml: PROBE Archive list middle fingers lift input=32 travel=80 stretch=0
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-12) angle=QPoint(0,-24) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-10) angle=QPoint(0,-20) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-8) angle=QPoint(0,-16) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-6) angle=QPoint(0,-12) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-4) angle=QPoint(0,-8) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-3) angle=QPoint(0,-6) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-2) angle=QPoint(0,-4) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+qml: PROBE Archive list middle last momentum OS momentum=46 travel=195 stretch=0 sinceLift=177
+hyperbox.wheel: wheel Qt::ScrollEnd pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollEnd pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+qml: PROBE Archive list middle ScrollEnd travel=195 stretch=0
+qml: PROBE Archive list middle afterEnd=100 travel=225.6291356683978 extra=30.629135668397794 stretch=0
+qml: PROBE Archive list middle afterEnd=250 travel=256.48854628219476 extra=61.48854628219476 stretch=0
+qml: PROBE Archive list middle afterEnd=500 travel=280.1609355994982 extra=85.1609355994982 stretch=0
+qml: PROBE Archive list middle afterEnd=1000 travel=286.6782141144048 extra=91.6782141144048 stretch=0
+hyperbox.wheel: wheel Qt::ScrollBegin pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventNotSynthesized device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollBegin pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventNotSynthesized device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,12) angle=QPoint(0,24) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,16) angle=QPoint(0,32) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,20) angle=QPoint(0,40) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,20) angle=QPoint(0,40) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,20) angle=QPoint(0,40) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,20) angle=QPoint(0,40) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+qml: PROBE Archive list top fingers lift input=108 travel=0 stretch=5.4
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,18) angle=QPoint(0,36) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,16) angle=QPoint(0,32) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,14) angle=QPoint(0,28) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,12) angle=QPoint(0,24) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,10) angle=QPoint(0,20) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,8) angle=QPoint(0,16) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,6) angle=QPoint(0,12) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,4) angle=QPoint(0,8) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,3) angle=QPoint(0,6) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,2) angle=QPoint(0,4) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+qml: PROBE Archive list top last momentum OS momentum=123 travel=0 stretch=11.55 sinceLift=994
+hyperbox.wheel: wheel Qt::ScrollEnd pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollEnd pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+qml: PROBE Archive list top ScrollEnd travel=0 stretch=11.55
+qml: PROBE Archive list top afterEnd=100 travel=0 extra=0 stretch=3.407499241419886
+qml: PROBE Archive list top afterEnd=250 travel=0 extra=0 stretch=0.5216478813415865
+qml: PROBE Archive list top afterEnd=500 travel=0 extra=0 stretch=0
+qml: PROBE Archive list top afterEnd=1000 travel=0 extra=0 stretch=0
+hyperbox.wheel: wheel Qt::ScrollBegin pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventNotSynthesized device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollBegin pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventNotSynthesized device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-12) angle=QPoint(0,-24) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-16) angle=QPoint(0,-32) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-20) angle=QPoint(0,-40) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-20) angle=QPoint(0,-40) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-20) angle=QPoint(0,-40) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-20) angle=QPoint(0,-40) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+qml: PROBE Archive list bottom fingers lift input=108 travel=0 stretch=-5.4
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-18) angle=QPoint(0,-36) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-16) angle=QPoint(0,-32) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-14) angle=QPoint(0,-28) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-12) angle=QPoint(0,-24) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-10) angle=QPoint(0,-20) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-8) angle=QPoint(0,-16) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-6) angle=QPoint(0,-12) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-4) angle=QPoint(0,-8) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-3) angle=QPoint(0,-6) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-2) angle=QPoint(0,-4) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+qml: PROBE Archive list bottom last momentum OS momentum=123 travel=0 stretch=-11.55 sinceLift=1002
+hyperbox.wheel: wheel Qt::ScrollEnd pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+hyperbox.wheel: wheel Qt::ScrollEnd pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(449.5,315) dpr=2
+qml: PROBE Archive list bottom ScrollEnd travel=0 stretch=-11.55
+qml: PROBE Archive list bottom afterEnd=100 travel=0 extra=0 stretch=-3.488031456394533
+qml: PROBE Archive list bottom afterEnd=250 travel=0 extra=0 stretch=-0.5347860529840719
+qml: PROBE Archive list bottom afterEnd=500 travel=0 extra=0 stretch=0
+qml: PROBE Archive list bottom afterEnd=1000 travel=0 extra=0 stretch=0
+qml: PROBE reader range 519
+hyperbox.wheel: wheel Qt::ScrollBegin pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventNotSynthesized device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollBegin pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventNotSynthesized device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-4) angle=QPoint(0,-8) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-8) angle=QPoint(0,-16) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-10) angle=QPoint(0,-20) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-10) angle=QPoint(0,-20) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+qml: PROBE Archive message middle fingers lift input=32 travel=80 stretch=0
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-12) angle=QPoint(0,-24) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-10) angle=QPoint(0,-20) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-8) angle=QPoint(0,-16) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-6) angle=QPoint(0,-12) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-4) angle=QPoint(0,-8) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-3) angle=QPoint(0,-6) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-2) angle=QPoint(0,-4) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+qml: PROBE Archive message middle last momentum OS momentum=46 travel=195 stretch=0 sinceLift=209
+hyperbox.wheel: wheel Qt::ScrollEnd pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollEnd pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+qml: PROBE Archive message middle ScrollEnd travel=195 stretch=0
+qml: PROBE Archive message middle afterEnd=100 travel=219.11542789377245 extra=24.11542789377245 stretch=0
+qml: PROBE Archive message middle afterEnd=250 travel=241.5962848947072 extra=46.596284894707196 stretch=0
+qml: PROBE Archive message middle afterEnd=500 travel=258.88226433391924 extra=63.88226433391924 stretch=0
+qml: PROBE Archive message middle afterEnd=1000 travel=261.73168906241614 extra=66.73168906241614 stretch=0
+hyperbox.wheel: wheel Qt::ScrollBegin pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventNotSynthesized device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollBegin pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventNotSynthesized device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,12) angle=QPoint(0,24) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,16) angle=QPoint(0,32) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,20) angle=QPoint(0,40) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,20) angle=QPoint(0,40) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,20) angle=QPoint(0,40) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,20) angle=QPoint(0,40) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+qml: PROBE Archive message top fingers lift input=108 travel=0 stretch=5.4
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,18) angle=QPoint(0,36) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,16) angle=QPoint(0,32) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,14) angle=QPoint(0,28) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,12) angle=QPoint(0,24) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,10) angle=QPoint(0,20) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,8) angle=QPoint(0,16) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,6) angle=QPoint(0,12) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,4) angle=QPoint(0,8) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,3) angle=QPoint(0,6) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,2) angle=QPoint(0,4) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,1) angle=QPoint(0,2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+qml: PROBE Archive message top last momentum OS momentum=123 travel=0 stretch=11.55 sinceLift=995
+hyperbox.wheel: wheel Qt::ScrollEnd pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollEnd pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+qml: PROBE Archive message top ScrollEnd travel=0 stretch=11.55
+qml: PROBE Archive message top afterEnd=100 travel=0 extra=0 stretch=3.3722326231782533
+qml: PROBE Archive message top afterEnd=250 travel=0 extra=0 stretch=0.5174708608147999
+qml: PROBE Archive message top afterEnd=500 travel=0 extra=0 stretch=0
+qml: PROBE Archive message top afterEnd=1000 travel=0 extra=0 stretch=0
+hyperbox.wheel: wheel Qt::ScrollBegin pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventNotSynthesized device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollBegin pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventNotSynthesized device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-12) angle=QPoint(0,-24) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-16) angle=QPoint(0,-32) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-20) angle=QPoint(0,-40) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-20) angle=QPoint(0,-40) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-20) angle=QPoint(0,-40) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollUpdate pixel=QPoint(0,-20) angle=QPoint(0,-40) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+qml: PROBE Archive message bottom fingers lift input=108 travel=0 stretch=-5.4
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-18) angle=QPoint(0,-36) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-16) angle=QPoint(0,-32) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-14) angle=QPoint(0,-28) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-12) angle=QPoint(0,-24) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-10) angle=QPoint(0,-20) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-8) angle=QPoint(0,-16) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-6) angle=QPoint(0,-12) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-4) angle=QPoint(0,-8) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-3) angle=QPoint(0,-6) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-2) angle=QPoint(0,-4) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollMomentum pixel=QPoint(0,-1) angle=QPoint(0,-2) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+qml: PROBE Archive message bottom last momentum OS momentum=123 travel=0 stretch=-11.55 sinceLift=1000
+hyperbox.wheel: wheel Qt::ScrollEnd pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+hyperbox.wheel: wheel Qt::ScrollEnd pixel=QPoint(0,0) angle=QPoint(0,0) inverted=false source=Qt::MouseEventSynthesizedBySystem device=QFlags<QInputDevice::DeviceType>(Mouse) at QPointF(970,248) dpr=2
+qml: PROBE Archive message bottom ScrollEnd travel=0 stretch=-11.55
+qml: PROBE Archive message bottom afterEnd=100 travel=0 extra=0 stretch=-3.4707975167497125
+qml: PROBE Archive message bottom afterEnd=250 travel=0 extra=0 stretch=-0.5330158326185699
+qml: PROBE Archive message bottom afterEnd=500 travel=0 extra=0 stretch=0
+qml: PROBE Archive message bottom afterEnd=1000 travel=0 extra=0 stretch=0
+qml: PROBE DONE

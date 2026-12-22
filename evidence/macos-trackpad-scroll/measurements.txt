@@ -1,0 +1,119 @@
+
+settings-probe
+PROBE settings found 964 612
+PROBE Appearance full motion range 1912 motion 1 smooth true
+PROBE Appearance full motion input=32 travel=80
+PROBE Appearance full motion momentum=46 travel=195
+PROBE Appearance full motion ScrollEnd travel=195
+PROBE Appearance full motion afterEnd=100 extra=33.931856915082335
+PROBE Appearance full motion afterEnd=250 extra=65.16091653220127
+PROBE Appearance full motion afterEnd=500 extra=89.13835012633047
+PROBE Appearance full motion afterEnd=1000 extra=95.98735746948745
+PROBE Appearance smooth off range 1912 motion 1 smooth false
+PROBE Appearance smooth off input=32 travel=80
+PROBE Appearance smooth off momentum=46 travel=195
+PROBE Appearance smooth off ScrollEnd travel=195
+PROBE Appearance smooth off afterEnd=100 extra=23.365016139949716
+PROBE Appearance smooth off afterEnd=250 extra=45.08810004196147
+PROBE Appearance smooth off afterEnd=500 extra=61.28152506958526
+PROBE Appearance smooth off afterEnd=1000 extra=63.502374721681406
+PROBE Appearance reduced motion range 1912 motion 0 smooth false
+PROBE Appearance reduced motion input=32 travel=80
+PROBE Appearance reduced motion momentum=46 travel=195
+PROBE Appearance reduced motion ScrollEnd travel=195
+PROBE Appearance reduced motion afterEnd=100 extra=0
+PROBE Appearance reduced motion afterEnd=250 extra=0
+PROBE Appearance reduced motion afterEnd=500 extra=0
+PROBE Appearance reduced motion afterEnd=1000 extra=0
+PROBE DONE
+
+mail-probe
+PROBE inbox count 50 range 1361
+PROBE Inbox list middle fingers lift input=32 travel=80 stretch=0
+PROBE Inbox list middle last momentum OS momentum=46 travel=195 stretch=0 sinceLift=199
+PROBE Inbox list middle ScrollEnd travel=195 stretch=0
+PROBE Inbox list middle afterEnd=100 travel=227.36039942622463 extra=32.36039942622463 stretch=0
+PROBE Inbox list middle afterEnd=250 travel=255.24767784589244 extra=60.24767784589244 stretch=0
+PROBE Inbox list middle afterEnd=500 travel=279.34060511286924 extra=84.34060511286924 stretch=0
+PROBE Inbox list middle afterEnd=1000 travel=286.15955088646615 extra=91.15955088646615 stretch=0
+PROBE queued archive 25
+PROBE archive count 30 range 755
+PROBE Archive list middle fingers lift input=32 travel=80 stretch=0
+PROBE Archive list middle last momentum OS momentum=46 travel=195 stretch=0 sinceLift=177
+PROBE Archive list middle ScrollEnd travel=195 stretch=0
+PROBE Archive list middle afterEnd=100 travel=225.6291356683978 extra=30.629135668397794 stretch=0
+PROBE Archive list middle afterEnd=250 travel=256.48854628219476 extra=61.48854628219476 stretch=0
+PROBE Archive list middle afterEnd=500 travel=280.1609355994982 extra=85.1609355994982 stretch=0
+PROBE Archive list middle afterEnd=1000 travel=286.6782141144048 extra=91.6782141144048 stretch=0
+PROBE Archive list top fingers lift input=108 travel=0 stretch=5.4
+PROBE Archive list top last momentum OS momentum=123 travel=0 stretch=11.55 sinceLift=994
+PROBE Archive list top ScrollEnd travel=0 stretch=11.55
+PROBE Archive list top afterEnd=100 travel=0 extra=0 stretch=3.407499241419886
+PROBE Archive list top afterEnd=250 travel=0 extra=0 stretch=0.5216478813415865
+PROBE Archive list top afterEnd=500 travel=0 extra=0 stretch=0
+PROBE Archive list top afterEnd=1000 travel=0 extra=0 stretch=0
+PROBE Archive list bottom fingers lift input=108 travel=0 stretch=-5.4
+PROBE Archive list bottom last momentum OS momentum=123 travel=0 stretch=-11.55 sinceLift=1002
+PROBE Archive list bottom ScrollEnd travel=0 stretch=-11.55
+PROBE Archive list bottom afterEnd=100 travel=0 extra=0 stretch=-3.488031456394533
+PROBE Archive list bottom afterEnd=250 travel=0 extra=0 stretch=-0.5347860529840719
+PROBE Archive list bottom afterEnd=500 travel=0 extra=0 stretch=0
+PROBE Archive list bottom afterEnd=1000 travel=0 extra=0 stretch=0
+PROBE reader range 519
+PROBE Archive message middle fingers lift input=32 travel=80 stretch=0
+PROBE Archive message middle last momentum OS momentum=46 travel=195 stretch=0 sinceLift=209
+PROBE Archive message middle ScrollEnd travel=195 stretch=0
+PROBE Archive message middle afterEnd=100 travel=219.11542789377245 extra=24.11542789377245 stretch=0
+PROBE Archive message middle afterEnd=250 travel=241.5962848947072 extra=46.596284894707196 stretch=0
+PROBE Archive message middle afterEnd=500 travel=258.88226433391924 extra=63.88226433391924 stretch=0
+PROBE Archive message middle afterEnd=1000 travel=261.73168906241614 extra=66.73168906241614 stretch=0
+PROBE Archive message top fingers lift input=108 travel=0 stretch=5.4
+PROBE Archive message top last momentum OS momentum=123 travel=0 stretch=11.55 sinceLift=995
+PROBE Archive message top ScrollEnd travel=0 stretch=11.55
+PROBE Archive message top afterEnd=100 travel=0 extra=0 stretch=3.3722326231782533
+PROBE Archive message top afterEnd=250 travel=0 extra=0 stretch=0.5174708608147999
+PROBE Archive message top afterEnd=500 travel=0 extra=0 stretch=0
+PROBE Archive message top afterEnd=1000 travel=0 extra=0 stretch=0
+PROBE Archive message bottom fingers lift input=108 travel=0 stretch=-5.4
+PROBE Archive message bottom last momentum OS momentum=123 travel=0 stretch=-11.55 sinceLift=1000
+PROBE Archive message bottom ScrollEnd travel=0 stretch=-11.55
+PROBE Archive message bottom afterEnd=100 travel=0 extra=0 stretch=-3.4707975167497125
+PROBE Archive message bottom afterEnd=250 travel=0 extra=0 stretch=-0.5330158326185699
+PROBE Archive message bottom afterEnd=500 travel=0 extra=0 stretch=0
+PROBE Archive message bottom afterEnd=1000 travel=0 extra=0 stretch=0
+PROBE DONE
+
+other-probe
+PROBE Calendar week hours range 882 type QQuickFlickable("calendarWeekTimeGrid") start 15
+PROBE Calendar week hours input=32 travel=80
+PROBE Calendar week hours momentum=46 travel=195
+PROBE Calendar week hours end travel=195
+PROBE Calendar week hours afterEnd=100 extra=28.606055643773885
+PROBE Calendar week hours afterEnd=250 extra=60.08495200506235
+PROBE Calendar week hours afterEnd=500 extra=84.29393633796832
+PROBE Calendar week hours afterEnd=1000 extra=91.1429285892354
+PROBE Mailbox sidebar range 263 type QQuickFlickable() start 15
+PROBE Mailbox sidebar input=32 travel=80
+PROBE Mailbox sidebar momentum=46 travel=195
+PROBE Mailbox sidebar end travel=195
+PROBE Mailbox sidebar afterEnd=100 extra=25.602320490048555
+PROBE Mailbox sidebar afterEnd=250 extra=49.54165202608186
+PROBE Mailbox sidebar afterEnd=500 extra=53
+PROBE Mailbox sidebar afterEnd=1000 extra=53
+PROBE DONE
+
+reader-switch-probe
+PROBE control y=0
+PROBE previous message before switch y=135 samples=4
+PROBE current after switch true samples=4 y=0
+PROBE newly shown y=15.710529594385344 afterSwitch=13
+PROBE new message after old ScrollEnd y=311.89885020531057 extra=296.18832061092525 vsControl=311.89885020531057 at=1019
+PROBE DONE
+
+reader-switch-control
+PROBE control y=0
+PROBE previous message before switch y=135 samples=4
+PROBE current after switch true samples=4 y=0
+PROBE newly shown y=0 afterSwitch=13
+PROBE new message after old ScrollEnd y=0 extra=0 vsControl=0 at=1019
+PROBE DONE
