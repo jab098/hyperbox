@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.22)
+project(native_grayscale_probe LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_AUTOMOC ON)
+find_package(Qt6 6.12.0 REQUIRED COMPONENTS Core Gui Qml Quick GuiPrivate QuickPrivate)
+qt_add_executable(native_grayscale_probe main.cpp)
+target_link_libraries(native_grayscale_probe PRIVATE Qt6::Core Qt6::Gui Qt6::Qml Qt6::Quick Qt6::GuiPrivate Qt6::QuickPrivate)
