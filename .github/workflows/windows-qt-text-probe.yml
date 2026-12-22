@@ -2,6 +2,9 @@ name: Windows Qt text rendering diagnostic
 on:
   push:
     branches: [investigate/windows-qt-text]
+    paths:
+      - investigations/windows-qt-text/probe.py
+      - .github/workflows/windows-qt-text-probe.yml
   workflow_dispatch:
 permissions:
   contents: read
