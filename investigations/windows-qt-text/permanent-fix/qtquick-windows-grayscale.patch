@@ -1,0 +1,29 @@
+diff --git a/src/quick/scenegraph/qsgdefaultglyphnode.cpp b/src/quick/scenegraph/qsgdefaultglyphnode.cpp
+--- a/src/quick/scenegraph/qsgdefaultglyphnode.cpp
++++ b/src/quick/scenegraph/qsgdefaultglyphnode.cpp
+@@ -6,6 +6,9 @@
+ #include "qsgdefaultglyphnode_p_p.h"
+ 
+ #include <private/qrawfont_p.h>
++#ifdef Q_OS_WIN
++#include <private/qpaintengine_raster_p.h>
++#endif
+ 
+ QT_BEGIN_NAMESPACE
+ 
+@@ -124,6 +127,15 @@
+                 break;
+             default:
+                 glyphFormat = QFontEngine::Format_None;
++#ifdef Q_OS_WIN
++                // Match the Windows raster paint engine's smoothing preference.
++                // DirectWrite leaves the default glyph format unspecified; the
++                // scene graph otherwise falls back to a three-channel mask.
++                if (fontEngine->type() == QFontEngine::DirectWrite
++                    && fontEngine->glyphFormat == QFontEngine::Format_None
++                    && !QRasterPaintEngine::clearTypeFontsEnabled())
++                    glyphFormat = QFontEngine::Format_A8;
++#endif
+                 break;
+             }
+         }

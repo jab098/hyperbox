@@ -1,0 +1,54 @@
+name: Windows Qt Quick grayscale candidate build
+on:
+  push:
+    branches: [investigate/windows-qt-text]
+    paths:
+      - 'investigations/windows-qt-text/permanent-fix/qtquick-windows-grayscale.patch'
+      - 'investigations/windows-qt-text/permanent-fix/fetch_sdk.py'
+      - '.github/workflows/windows-grayscale-qt-build.yml'
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-2025
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: ilammy/msvc-dev-cmd@v1
+        with:
+          arch: x64
+      - name: Official Windows Qt 6.12 SDK
+        shell: pwsh
+        run: |
+          python investigations/windows-qt-text/permanent-fix/fetch_sdk.py D:/qt-sdk
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Fetch and patch matching Qt Declarative
+        shell: pwsh
+        run: |
+          git clone --depth 1 --branch v6.12.0 https://github.com/qt/qtdeclarative.git D:/qt-declarative
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          git -C D:/qt-declarative apply "$PWD/investigations/windows-qt-text/permanent-fix/qtquick-windows-grayscale.patch"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Configure module
+        shell: pwsh
+        run: |
+          cmake -S D:/qt-declarative -B D:/qt-quick-build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=D:/qt-sdk -DQT_BUILD_TESTS=OFF -DQT_BUILD_EXAMPLES=OFF -DCMAKE_INSTALL_PREFIX=D:/qt-quick-install
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Build Qt Quick
+        shell: pwsh
+        run: cmake --build D:/qt-quick-build --target Quick --parallel 4
+      - name: Collect candidate DLL
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Path candidate | Out-Null
+          $dll = Get-ChildItem D:/qt-quick-build -Recurse -Filter Qt6Quick.dll | Select-Object -First 1
+          if (!$dll) { throw "Patched Qt Quick DLL missing" }
+          Copy-Item $dll.FullName candidate/
+          Get-FileHash candidate/Qt6Quick.dll | ConvertTo-Json | Out-File candidate/checksum.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: qtquick-windows-grayscale-candidate
+          path: candidate
