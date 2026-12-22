@@ -1,0 +1,16 @@
+{
+  "font_engine_requested": "windows",
+  "qt_scale_factor": 1.5,
+  "windows_smoothing_type": 1,
+  "desktop_size": [
+    1920,
+    1080
+  ],
+  "window_rect": [
+    -8,
+    -8,
+    1928,
+    1040
+  ],
+  "window_foreground": true
+}

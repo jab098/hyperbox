@@ -1,0 +1,226 @@
+{
+  "qt": "6.12.0",
+  "smoothing_enabled": true,
+  "smoothing_type": 1,
+  "engine": "native",
+  "requested_scale": "1.5",
+  "window_dpr": 1.5,
+  "graphics_api": "GraphicsApi.Direct3D11",
+  "image_size": [
+    1020,
+    380
+  ],
+  "pixel_ratio_from_capture": 1.5,
+  "metrics": [
+    {
+      "size": 12,
+      "mode": "native-default",
+      "ink": 636,
+      "fraction_chromatic": 0.857,
+      "maximum_chroma": 140
+    },
+    {
+      "size": 12,
+      "mode": "native-no-hinting",
+      "ink": 697,
+      "fraction_chromatic": 0.897,
+      "maximum_chroma": 140
+    },
+    {
+      "size": 12,
+      "mode": "native-untranslated",
+      "ink": 630,
+      "fraction_chromatic": 0.859,
+      "maximum_chroma": 140
+    },
+    {
+      "size": 12,
+      "mode": "qt",
+      "ink": 734,
+      "fraction_chromatic": 0.918,
+      "maximum_chroma": 131
+    },
+    {
+      "size": 12,
+      "mode": "curve",
+      "ink": 564,
+      "fraction_chromatic": 0.0,
+      "maximum_chroma": 0
+    },
+    {
+      "size": 13,
+      "mode": "native-default",
+      "ink": 790,
+      "fraction_chromatic": 0.741,
+      "maximum_chroma": 140
+    },
+    {
+      "size": 13,
+      "mode": "native-no-hinting",
+      "ink": 839,
+      "fraction_chromatic": 0.845,
+      "maximum_chroma": 140
+    },
+    {
+      "size": 13,
+      "mode": "native-untranslated",
+      "ink": 802,
+      "fraction_chromatic": 0.752,
+      "maximum_chroma": 140
+    },
+    {
+      "size": 13,
+      "mode": "qt",
+      "ink": 866,
+      "fraction_chromatic": 0.874,
+      "maximum_chroma": 131
+    },
+    {
+      "size": 13,
+      "mode": "curve",
+      "ink": 689,
+      "fraction_chromatic": 0.0,
+      "maximum_chroma": 0
+    },
+    {
+      "size": 14,
+      "mode": "native-default",
+      "ink": 880,
+      "fraction_chromatic": 0.735,
+      "maximum_chroma": 140
+    },
+    {
+      "size": 14,
+      "mode": "native-no-hinting",
+      "ink": 889,
+      "fraction_chromatic": 0.801,
+      "maximum_chroma": 140
+    },
+    {
+      "size": 14,
+      "mode": "native-untranslated",
+      "ink": 884,
+      "fraction_chromatic": 0.731,
+      "maximum_chroma": 140
+    },
+    {
+      "size": 14,
+      "mode": "qt",
+      "ink": 917,
+      "fraction_chromatic": 0.882,
+      "maximum_chroma": 129
+    },
+    {
+      "size": 14,
+      "mode": "curve",
+      "ink": 781,
+      "fraction_chromatic": 0.0,
+      "maximum_chroma": 0
+    },
+    {
+      "size": 16,
+      "mode": "native-default",
+      "ink": 1036,
+      "fraction_chromatic": 0.708,
+      "maximum_chroma": 140
+    },
+    {
+      "size": 16,
+      "mode": "native-no-hinting",
+      "ink": 1098,
+      "fraction_chromatic": 0.771,
+      "maximum_chroma": 140
+    },
+    {
+      "size": 16,
+      "mode": "native-untranslated",
+      "ink": 1043,
+      "fraction_chromatic": 0.704,
+      "maximum_chroma": 140
+    },
+    {
+      "size": 16,
+      "mode": "qt",
+      "ink": 1125,
+      "fraction_chromatic": 0.816,
+      "maximum_chroma": 128
+    },
+    {
+      "size": 16,
+      "mode": "curve",
+      "ink": 953,
+      "fraction_chromatic": 0.0,
+      "maximum_chroma": 0
+    },
+    {
+      "size": 17,
+      "mode": "native-default",
+      "ink": 1163,
+      "fraction_chromatic": 0.724,
+      "maximum_chroma": 140
+    },
+    {
+      "size": 17,
+      "mode": "native-no-hinting",
+      "ink": 1236,
+      "fraction_chromatic": 0.699,
+      "maximum_chroma": 140
+    },
+    {
+      "size": 17,
+      "mode": "native-untranslated",
+      "ink": 1191,
+      "fraction_chromatic": 0.711,
+      "maximum_chroma": 140
+    },
+    {
+      "size": 17,
+      "mode": "qt",
+      "ink": 1266,
+      "fraction_chromatic": 0.813,
+      "maximum_chroma": 129
+    },
+    {
+      "size": 17,
+      "mode": "curve",
+      "ink": 1065,
+      "fraction_chromatic": 0.0,
+      "maximum_chroma": 0
+    },
+    {
+      "size": 20,
+      "mode": "native-default",
+      "ink": 1569,
+      "fraction_chromatic": 0.644,
+      "maximum_chroma": 140
+    },
+    {
+      "size": 20,
+      "mode": "native-no-hinting",
+      "ink": 1587,
+      "fraction_chromatic": 0.629,
+      "maximum_chroma": 140
+    },
+    {
+      "size": 20,
+      "mode": "native-untranslated",
+      "ink": 1531,
+      "fraction_chromatic": 0.647,
+      "maximum_chroma": 140
+    },
+    {
+      "size": 20,
+      "mode": "qt",
+      "ink": 1685,
+      "fraction_chromatic": 0.714,
+      "maximum_chroma": 128
+    },
+    {
+      "size": 20,
+      "mode": "curve",
+      "ink": 1382,
+      "fraction_chromatic": 0.0,
+      "maximum_chroma": 0
+    }
+  ]
+}

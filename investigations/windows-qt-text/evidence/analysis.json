@@ -1,0 +1,145 @@
+{
+  "native": {
+    "sidebar Drafts": {
+      "background": [
+        32,
+        32,
+        32
+      ],
+      "ink": 432,
+      "chromatic": 308,
+      "fraction_chromatic": 0.713,
+      "max_chroma": 140
+    },
+    "sidebar Starred": {
+      "background": [
+        32,
+        32,
+        32
+      ],
+      "ink": 486,
+      "chromatic": 321,
+      "fraction_chromatic": 0.6605,
+      "max_chroma": 140
+    },
+    "list sender": {
+      "background": [
+        32,
+        32,
+        32
+      ],
+      "ink": 935,
+      "chromatic": 559,
+      "fraction_chromatic": 0.5979,
+      "max_chroma": 141
+    },
+    "toolbar Archive": {
+      "background": [
+        26,
+        26,
+        26
+      ],
+      "ink": 457,
+      "chromatic": 318,
+      "fraction_chromatic": 0.6958,
+      "max_chroma": 144
+    },
+    "reader subject": {
+      "background": [
+        26,
+        26,
+        26
+      ],
+      "ink": 3900,
+      "chromatic": 1866,
+      "fraction_chromatic": 0.4785,
+      "max_chroma": 145
+    },
+    "body first line": {
+      "background": [
+        36,
+        36,
+        36
+      ],
+      "ink": 4777,
+      "chromatic": 3564,
+      "fraction_chromatic": 0.7461,
+      "max_chroma": 138
+    }
+  },
+  "freetype": {
+    "sidebar Drafts": {
+      "background": [
+        32,
+        32,
+        32
+      ],
+      "ink": 399,
+      "chromatic": 0,
+      "fraction_chromatic": 0.0,
+      "max_chroma": 0
+    },
+    "sidebar Starred": {
+      "background": [
+        32,
+        32,
+        32
+      ],
+      "ink": 461,
+      "chromatic": 0,
+      "fraction_chromatic": 0.0,
+      "max_chroma": 0
+    },
+    "list sender": {
+      "background": [
+        32,
+        32,
+        32
+      ],
+      "ink": 852,
+      "chromatic": 0,
+      "fraction_chromatic": 0.0,
+      "max_chroma": 0
+    },
+    "toolbar Archive": {
+      "background": [
+        26,
+        26,
+        26
+      ],
+      "ink": 412,
+      "chromatic": 0,
+      "fraction_chromatic": 0.0,
+      "max_chroma": 0
+    },
+    "reader subject": {
+      "background": [
+        26,
+        26,
+        26
+      ],
+      "ink": 3380,
+      "chromatic": 0,
+      "fraction_chromatic": 0.0,
+      "max_chroma": 0
+    },
+    "body first line": {
+      "background": [
+        36,
+        36,
+        36
+      ],
+      "ink": 4192,
+      "chromatic": 0,
+      "fraction_chromatic": 0.0,
+      "max_chroma": 0
+    }
+  },
+  "cleartype_off_vs_on_changed_pixels": {
+    "native-default": 0,
+    "native-no-hinting": 0,
+    "native-untranslated": 0,
+    "qt": 22,
+    "curve": 0
+  }
+}
