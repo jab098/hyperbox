@@ -1,0 +1,19 @@
+{
+  "font_engine_requested": "windows",
+  "qt_scale_factor": 1.5,
+  "qtquick_sha256": "677d3cccc9ab3f6bcfabe78a21996349e250b5053f104a0620e4fe2b839a8693",
+  "patched": true,
+  "theme": "light",
+  "windows_smoothing_type": 1,
+  "desktop_size": [
+    1920,
+    1080
+  ],
+  "window_rect": [
+    -8,
+    -8,
+    1928,
+    1040
+  ],
+  "window_foreground": true
+}

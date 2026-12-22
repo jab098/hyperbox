@@ -1,0 +1,12 @@
+qt.qpa.fonts: Populating font family aliases took 29 ms. Replace uses of missing font family "Segoe UI" with one that exists to avoid this cost.
+qt.text.font.db: OpenType support missing for "Geist", script 11
+qt.text.font.db: OpenType support missing for ".AppleIndicFont", script 11
+qt.text.font.db: OpenType support missing for "Geist", script 11
+qt.text.font.db: OpenType support missing for ".AppleIndicFont", script 11
+qt.text.font.db: OpenType support missing for ".AppleIndicFont", script 11
+qt.text.font.db: OpenType support missing for "Arial", script 11
+qt.text.font.db: OpenType support missing for "Times New Roman", script 11
+qt.text.font.db: OpenType support missing for ".AppleIndicFont", script 11
+qt.text.font.db: OpenType support missing for ".AppleIndicFont", script 11
+qt.text.font.db: OpenType support missing for "Geist", script 11
+qt.text.font.db: OpenType support missing for ".AppleIndicFont", script 11

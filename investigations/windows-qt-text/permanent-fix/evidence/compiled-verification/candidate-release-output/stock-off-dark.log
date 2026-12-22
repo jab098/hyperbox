@@ -1,0 +1,2 @@
+2026-12-22 21:57:16.735 +00:00 INFO  hyperbox::diagnostics: version: Hyperbox 0.1.76 (release profile, Windows app); os: Windows 11 24H2; Windows_NT 10.0.26100 x86_64; qt: 6.12.0; desktop: Windows (windows)
+2026-12-22 21:57:17.114 +00:00 INFO  qt: qml: hyperbox: System theme from scheme: AppsUseLightTheme, accent: DWM AccentColor
