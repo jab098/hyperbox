@@ -1,0 +1,69 @@
+name: Windows ARM64 native grayscale policy probe
+on:
+  push:
+    branches: [investigate/windows-qt-text]
+    paths:
+      - '.github/workflows/windows-arm-grayscale-policy-probe.yml'
+      - 'investigations/windows-qt-text/permanent-fix/fetch_arm_sdk.py'
+permissions:
+  contents: read
+jobs:
+  windows-arm64:
+    runs-on: windows-11-arm
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: ilammy/msvc-dev-cmd@v1
+        with:
+          arch: arm64
+      - name: Install matching ARM64 and host Qt SDKs
+        shell: pwsh
+        run: |
+          python investigations/windows-qt-text/permanent-fix/fetch_arm_sdk.py "$env:RUNNER_TEMP/qt-arm"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python investigations/windows-qt-text/permanent-fix/fetch_sdk.py "$env:RUNNER_TEMP/qt-host"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Compile native ARM64 probe
+        shell: pwsh
+        run: |
+          cmake -S investigations/windows-qt-text/permanent-fix -B probe-build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH="$env:RUNNER_TEMP/qt-arm" -DQT_HOST_PATH="$env:RUNNER_TEMP/qt-host" -DQT_FORCE_FIND_TOOLS=ON
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          cmake --build probe-build --parallel 4
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          dumpbin /headers probe-build/native_grayscale_probe.exe | Select-String 'machine'
+      - name: Native ARM64 Windows color, layout and scroll matrix
+        shell: pwsh
+        run: |
+          $env:PATH="$env:RUNNER_TEMP/qt-arm/bin;${env:PATH}"
+          $env:QT_QPA_PLATFORM_PLUGIN_PATH="$env:RUNNER_TEMP/qt-arm/plugins/platforms"
+          $env:QSG_RENDER_LOOP="threaded"
+          $env:QT_QPA_PLATFORM="windows"
+          New-Item -ItemType Directory -Path results | Out-Null
+          $scene="$PWD/investigations/windows-qt-text/permanent-fix/scene.qml"
+          $fonts="$PWD/crates/ui/fonts"
+          function run-probe($policy,$scenario,$smoothing,$scale,$name) {
+            $env:QT_SCALE_FACTOR=$scale
+            & .\probe-build\native_grayscale_probe.exe $scene $policy $scenario $smoothing $fonts "$PWD/results/$name"
+            if ($LASTEXITCODE -ne 0) { throw "Probe failed: $name ($LASTEXITCODE)" }
+          }
+          foreach ($scale in @("1","1.5","2")) {
+            foreach ($policy in @("original","policy")) {
+              run-probe $policy "static" "off" $scale "$policy-off-$scale"
+            }
+          }
+          foreach ($policy in @("original","policy")) {
+            run-probe $policy "static" "on" "1.5" "$policy-on-1.5"
+          }
+          foreach ($repeat in 1..3) {
+            foreach ($policy in @("original","policy")) {
+              run-probe $policy "bench" "off" "1.5" "$policy-bench-$repeat"
+            }
+          }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: windows-arm64-policy-results
+          path: results
