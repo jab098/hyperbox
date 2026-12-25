@@ -1,0 +1,31 @@
+qml: EDGE START Inbox-top rows 2000 factor 2.5 y -6 bounds -6 69425 offset 0
+qml: EDGE Inbox-top lift 4.496556560504855 y -6
+qml: EDGE Inbox-top momentum 1 offset 5.396556560504855 held 0 y -6 ms 48.647457999999986
+qml: EDGE Inbox-top momentum 39 offset 0 held 0 y -6 ms 999.340083
+qml: EDGE Inbox-top end 0 y -6
+qml: EDGE RESULT Inbox-top peak 5.396556560504855 settledMs 200.8687080000001 offset 0 boundError 0
+qml: EDGE START Inbox-bottom rows 2000 factor 2.5 y 69469 bounds -6 69469 offset 0
+qml: EDGE Inbox-bottom lift -4.5300708508152425 y 69469
+qml: EDGE Inbox-bottom momentum 1 offset -5.430070850815243 held 0 y 69469 ms 48.71345900000026
+qml: EDGE Inbox-bottom momentum 39 offset 0 held 0 y 69469 ms 998.9641670000003
+qml: EDGE Inbox-bottom end 0 y 69469
+qml: EDGE RESULT Inbox-bottom peak 5.430070850815243 settledMs 200.8989169999999 offset 0 boundError 0
+qml: EDGE START Inbox-arrival rows 2000 factor 2.5 y 114 bounds -6 69469 offset 0
+qml: EDGE Inbox-arrival lift 2.9101514406686824 y -6
+qml: EDGE Inbox-arrival momentum 1 offset 3.8101514406686823 held 0 y -6 ms 49.37454199999944
+qml: EDGE Inbox-arrival momentum 39 offset 0 held 0 y -6 ms 998.4084170000003
+qml: EDGE Inbox-arrival end 0 y -6
+qml: EDGE RESULT Inbox-arrival peak 3.8101514406686823 settledMs 174.78908300000057 offset 0 boundError 0
+qml: EDGE START Reader-top rows 2000 factor 2.5 y 0 bounds 0 342 offset 0
+qml: EDGE Reader-top lift 5.4 y 0
+qml: EDGE Reader-top momentum 1 offset 6.3 held 0 y 0 ms 50.769375
+qml: EDGE Reader-top momentum 39 offset 0 held 0 y 0 ms 1000.7522079999997
+qml: EDGE Reader-top end 0 y 0
+qml: EDGE RESULT Reader-top peak 6.3 settledMs 216.69395800000058 offset 0 boundError 0
+qml: EDGE START Reader-bottom rows 2000 factor 2.5 y 342 bounds 0 342 offset 0
+qml: EDGE Reader-bottom lift -5.4 y 342
+qml: EDGE Reader-bottom momentum 1 offset -6.3 held 0 y 342 ms 50.6894579999987
+qml: EDGE Reader-bottom momentum 39 offset 0 held 0 y 342 ms 1001.2276249999982
+qml: EDGE Reader-bottom end 0 y 342
+qml: EDGE RESULT Reader-bottom peak 6.3 settledMs 216.634125 offset 0 boundError 0
+qml: EDGE DONE

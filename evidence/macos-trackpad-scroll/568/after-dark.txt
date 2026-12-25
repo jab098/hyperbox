@@ -1,0 +1,31 @@
+qml: EDGE START Inbox-top rows 2000 factor 2.5 y -6 bounds -6 69425 offset 0
+qml: EDGE Inbox-top lift 5.348114081262461 y -6
+qml: EDGE Inbox-top momentum 1 offset 6.248114081262461 held 0 y -6 ms 48.34320799999998
+qml: EDGE Inbox-top momentum 39 offset 0 held 0 y -6 ms 998.3629159999999
+qml: EDGE Inbox-top end 0 y -6
+qml: EDGE RESULT Inbox-top peak 6.248114081262461 settledMs 216.49979100000022 offset 0 boundError 0
+qml: EDGE START Inbox-bottom rows 2000 factor 2.5 y 69469 bounds -6 69469 offset 0
+qml: EDGE Inbox-bottom lift -5.4 y 69469
+qml: EDGE Inbox-bottom momentum 1 offset -6.3 held 0 y 69469 ms 48.8162089999998
+qml: EDGE Inbox-bottom momentum 39 offset 0 held 0 y 69469 ms 1000.2055839999998
+qml: EDGE Inbox-bottom end 0 y 69469
+qml: EDGE RESULT Inbox-bottom peak 6.3 settledMs 217.61391700000084 offset 0 boundError 0
+qml: EDGE START Inbox-arrival rows 2000 factor 2.5 y 114 bounds -6 69469 offset 0
+qml: EDGE Inbox-arrival lift 3 y -6
+qml: EDGE Inbox-arrival momentum 1 offset 3.9 held 0 y -6 ms 47.909542000000364
+qml: EDGE Inbox-arrival momentum 39 offset 0 held 0 y -6 ms 999.1578330000006
+qml: EDGE Inbox-arrival end 0 y -6
+qml: EDGE RESULT Inbox-arrival peak 3.9 settledMs 176.18633299999962 offset 0 boundError 0
+qml: EDGE START Reader-top rows 2000 factor 2.5 y 0 bounds 0 342 offset 0
+qml: EDGE Reader-top lift 5.4 y 0
+qml: EDGE Reader-top momentum 1 offset 6.3 held 0 y 0 ms 50.31225
+qml: EDGE Reader-top momentum 39 offset 0 held 0 y 0 ms 1000.3065830000006
+qml: EDGE Reader-top end 0 y 0
+qml: EDGE RESULT Reader-top peak 6.3 settledMs 216.45187500000094 offset 0 boundError 0
+qml: EDGE START Reader-bottom rows 2000 factor 2.5 y 342 bounds 0 342 offset 0
+qml: EDGE Reader-bottom lift -5.4 y 342
+qml: EDGE Reader-bottom momentum 1 offset -6.3 held 0 y 342 ms 49.97066599999927
+qml: EDGE Reader-bottom momentum 39 offset 0 held 0 y 342 ms 1001.1629160000011
+qml: EDGE Reader-bottom end 0 y 342
+qml: EDGE RESULT Reader-bottom peak 6.3 settledMs 217.564375 offset 0 boundError 0
+qml: EDGE DONE

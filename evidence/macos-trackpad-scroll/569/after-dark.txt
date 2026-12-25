@@ -1,0 +1,16 @@
+qml: PAUSE no contact end 195 samples 0
+qml: PAUSE no contact contact 0 immediate 0
+qml: PAUSE no contact after300ms 0 extra 0
+qml: PAUSE touch end 195 samples 0
+qml: PAUSE touch contact 0 immediate 0
+qml: PAUSE touch after300ms 0 extra 0
+qml: PAUSE touch stationary end 195 samples 0
+qml: PAUSE touch stationary contact 0 immediate 0
+qml: PAUSE touch stationary after300ms 0 extra 0
+qml: PAUSE touch move end 195 samples 0
+qml: PAUSE touch move contact 0 immediate 2.5
+qml: PAUSE touch move after300ms 2.5 extra 2.5
+qml: PAUSE reduced touch end 195 samples 0
+qml: PAUSE reduced touch contact 0 immediate 0
+qml: PAUSE reduced touch after300ms 0 extra 0
+qml: TIMING DONE

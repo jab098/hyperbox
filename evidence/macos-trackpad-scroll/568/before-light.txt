@@ -1,0 +1,31 @@
+qml: EDGE START Inbox-top rows 2000 factor 2.5 y -6 bounds -6 69425 offset 0
+qml: EDGE Inbox-top lift 5.4 y -6
+qml: EDGE Inbox-top momentum 1 offset 7.1 held 355 y -6 ms 50.197417000000016
+qml: EDGE Inbox-top momentum 39 offset 11.55 held 577.5 y -6 ms 1000.9290420000002
+qml: EDGE Inbox-top end 11.55 y -6
+qml: EDGE RESULT Inbox-top peak 11.55 settledMs 1241.5876659999997 offset 0 boundError 0
+qml: EDGE START Inbox-bottom rows 2000 factor 2.5 y 69469 bounds -6 69469 offset 0
+qml: EDGE Inbox-bottom lift -5.4 y 69469
+qml: EDGE Inbox-bottom momentum 1 offset -7.1 held -355 y 69469 ms 50.0894580000001
+qml: EDGE Inbox-bottom momentum 39 offset -11.55 held -577.5 y 69469 ms 999.0756659999993
+qml: EDGE Inbox-bottom end -11.55 y 69469
+qml: EDGE RESULT Inbox-bottom peak 11.55 settledMs 1241.4303329999996 offset 0 boundError 0
+qml: EDGE START Inbox-arrival rows 2000 factor 2.5 y 114 bounds -6 69469 offset 0
+qml: EDGE Inbox-arrival lift 3 y -6
+qml: EDGE Inbox-arrival momentum 1 offset 4.7 held 235 y -6 ms 51.01537500000093
+qml: EDGE Inbox-arrival momentum 39 offset 9.15 held 457.5 y -6 ms 1000.7913750000009
+qml: EDGE Inbox-arrival end 9.15 y -6
+qml: EDGE RESULT Inbox-arrival peak 9.15 settledMs 1216.7061660000002 offset 0 boundError 0
+qml: EDGE START Reader-top rows 2000 factor 2.5 y 0 bounds 0 342 offset 0
+qml: EDGE Reader-top lift 5.4 y 0
+qml: EDGE Reader-top momentum 1 offset 7.1 held 355 y 0 ms 50.3890410000002
+qml: EDGE Reader-top momentum 39 offset 11.55 held 577.5 y 0 ms 999.90825
+qml: EDGE Reader-top end 11.55 y 0
+qml: EDGE RESULT Reader-top peak 11.55 settledMs 1241.573 offset 0 boundError 0
+qml: EDGE START Reader-bottom rows 2000 factor 2.5 y 342 bounds 0 342 offset 0
+qml: EDGE Reader-bottom lift -5.4 y 342
+qml: EDGE Reader-bottom momentum 1 offset -7.1 held -355 y 342 ms 49.569916999999435
+qml: EDGE Reader-bottom momentum 39 offset -11.55 held -577.5 y 342 ms 999.5966670000013
+qml: EDGE Reader-bottom end -11.55 y 342
+qml: EDGE RESULT Reader-bottom peak 11.55 settledMs 1239.1300830000005 offset 0 boundError 0
+qml: EDGE DONE

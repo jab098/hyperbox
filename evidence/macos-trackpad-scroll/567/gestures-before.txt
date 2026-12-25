@@ -1,0 +1,3 @@
+tst_Gestures.qml 0 1.0
+qml: FAIL: a vertical swipe scrolls the list from the first event, before the axis lock: 5
+qml: FAIL: and the area gets nothing:

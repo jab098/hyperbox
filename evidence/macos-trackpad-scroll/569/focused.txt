@@ -1,0 +1,6 @@
+pass  tst_WheelInput.qml  3.9 s
+pass  tst_Scrolling.qml  5.2 s
+pass  tst_WheelScrollerUsed.qml  1.0 s
+pass  tst_ReaderZoom.qml  1.9 s
+pass  tst_Gestures.qml  1.0 s
+hb: 5 tests, 0 failed, 13 s with 1 at once; slowest: tst_Scrolling 5 s, tst_WheelInput 4 s, tst_ReaderZoom 2 s, tst_WheelScrollerUsed 1 s, tst_Gestures 1 s

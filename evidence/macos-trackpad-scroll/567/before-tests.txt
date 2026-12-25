@@ -1,0 +1,14 @@
+FAIL  tst_WheelInput.qml  3.9 s  (exit 0, 4 stderr lines; a warning is a failure)
+      qml: FAIL: 32 px of input move the list 32 px, got 80
+      qml: FAIL: back by 32 px, got 80
+      qml: FAIL: 32 px of input move the reader 32 px, got 80
+      qml: FAIL: 36 px of input move the reader 36 px before the lift, got 90
+FAIL  tst_Scrolling.qml  5.3 s  (exit 0, 1 stderr line; a warning is a failure)
+      qml: FAIL: 20 px of input move the view 20 px at once, got 50
+FAIL  tst_WheelScrollerUsed.qml  0.9 s  (exit 0, 1 stderr line; a warning is a failure)
+      qml: FAIL: momentum should move the view 15 px, got 37.5
+pass  tst_ReaderZoom.qml  2.6 s
+hb: 4 tests, 3 failed, 13 s with 1 at once; slowest: tst_Scrolling 5 s, tst_WheelInput 4 s, tst_ReaderZoom 3 s, tst_WheelScrollerUsed 1 s
+hb: FAIL tst_WheelInput.qml
+hb: FAIL tst_Scrolling.qml
+hb: FAIL tst_WheelScrollerUsed.qml

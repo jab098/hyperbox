@@ -1,0 +1,16 @@
+qml: PAUSE no contact end 195 samples 0
+qml: PAUSE no contact contact 16.65974955428851 immediate 0
+qml: PAUSE no contact after300ms 57.07707086970038 extra 73.73682042398889
+qml: PAUSE touch end 195 samples 0
+qml: PAUSE touch contact 13.18559238756768 immediate 0
+qml: PAUSE touch after300ms 45.77183536590337 extra 58.95742775347105
+qml: PAUSE touch stationary end 195 samples 0
+qml: PAUSE touch stationary contact 16.56055732539562 immediate 0
+qml: PAUSE touch stationary after300ms 57.14178961706227 extra 73.7023469424579
+qml: PAUSE touch move end 195 samples 0
+qml: PAUSE touch move contact 16.624978958793804 immediate 2.5
+qml: PAUSE touch move after300ms 2.5 extra 19.124978958793804
+qml: PAUSE reduced touch end 195 samples 0
+qml: PAUSE reduced touch contact 0 immediate 0
+qml: PAUSE reduced touch after300ms 0 extra 0
+qml: TIMING DONE

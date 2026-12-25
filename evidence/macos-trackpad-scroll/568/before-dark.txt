@@ -1,0 +1,31 @@
+qml: EDGE START Inbox-top rows 2000 factor 2.5 y -6 bounds -6 69425 offset 0
+qml: EDGE Inbox-top lift 5.4 y -6
+qml: EDGE Inbox-top momentum 1 offset 7.1 held 355 y -6 ms 49.5017080000001
+qml: EDGE Inbox-top momentum 39 offset 3.1947377174236644 held 159.73688587118323 y -6 ms 999.704333
+qml: EDGE Inbox-top end 3.1947377174236644 y -6
+qml: EDGE RESULT Inbox-top peak 7.586056766896398 settledMs 1125.826375 offset 0 boundError 0
+qml: EDGE START Inbox-bottom rows 2000 factor 2.5 y 69469 bounds -6 69469 offset 0
+qml: EDGE Inbox-bottom lift -4.589531559051083 y 69469
+qml: EDGE Inbox-bottom momentum 1 offset -6.289531559051083 held -314.4765779525541 y 69469 ms 49.610333000000104
+qml: EDGE Inbox-bottom momentum 39 offset -3.5489266312888477 held -177.44633156444237 y 69469 ms 1000.5978750000005
+qml: EDGE Inbox-bottom end -3.5489266312888477 y 69469
+qml: EDGE RESULT Inbox-bottom peak 7.275275740322226 settledMs 1141.445125 offset 0 boundError 0
+qml: EDGE START Inbox-arrival rows 2000 factor 2.5 y 114 bounds -6 69469 offset 0
+qml: EDGE Inbox-arrival lift 2.758303226292841 y -6
+qml: EDGE Inbox-arrival momentum 1 offset 4.458303226292841 held 222.91516131464206 y -6 ms 49.7673329999987
+qml: EDGE Inbox-arrival momentum 39 offset 6.1738308984580375 held 308.69154492290187 y -6 ms 1000.1252079999987
+qml: EDGE Inbox-arrival end 6.1738308984580375 y -6
+qml: EDGE RESULT Inbox-arrival peak 6.533556561344135 settledMs 1191.0024590000007 offset 0 boundError 0
+qml: EDGE START Reader-top rows 2000 factor 2.5 y 0 bounds 0 342 offset 0
+qml: EDGE Reader-top lift 5.4 y 0
+qml: EDGE Reader-top momentum 1 offset 7.1 held 355 y 0 ms 50.926708000000566
+qml: EDGE Reader-top momentum 39 offset 11.55 held 577.5 y 0 ms 999.99775
+qml: EDGE Reader-top end 11.55 y 0
+qml: EDGE RESULT Reader-top peak 11.55 settledMs 1240.6893329999996 offset 0 boundError 0
+qml: EDGE START Reader-bottom rows 2000 factor 2.5 y 342 bounds 0 342 offset 0
+qml: EDGE Reader-bottom lift -5.4 y 342
+qml: EDGE Reader-bottom momentum 1 offset -7.1 held -355 y 342 ms 50.07595799999871
+qml: EDGE Reader-bottom momentum 39 offset -11.55 held -577.5 y 342 ms 1000.0102079999987
+qml: EDGE Reader-bottom end -11.55 y 342
+qml: EDGE RESULT Reader-bottom peak 11.55 settledMs 1241.8263330000007 offset 0 boundError 0
+qml: EDGE DONE

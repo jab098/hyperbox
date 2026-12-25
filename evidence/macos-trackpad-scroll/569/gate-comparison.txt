@@ -1,0 +1,87 @@
+macOS 27.0.1, Qt 6.12.0, Cocoa. Upstream 5b286488f6108649e619ee43e7052bf2b4d7d22f.
+The gate ran with HYPERBOX_QML_JOBS=3. The control ran each test alone with the upstream QML embedded in the original capture build (HYPERBOX_QML_SOURCE=0).
+The failure messages below are from the first pass of the gate. Each listed test also failed after retries.
+
+tst_CalendarMonthOverflow
+
+Upstream
+FAIL  tst_CalendarMonthOverflow.qml  1.0 s  (exit 0, 1 stderr line; a warning is a failure)
+      qml: FAIL: step 10 (a right click on an overflow row asks for its menu): right-click overflow row lost position
+
+PR
+FAIL  tst_CalendarMonthOverflow.qml  1.0 s  (exit 0, 1 stderr line; a warning is a failure)
+      qml: FAIL: step 10 (a right click on an overflow row asks for its menu): right-click overflow row lost position
+
+tst_MailParts
+
+Upstream
+FAIL  tst_MailParts.qml  1.2 s  (exit 0, 1 stderr line; a warning is a failure)
+      qml: FAIL: "Clear selection" is a small ghost button with key Esc
+
+PR
+FAIL  tst_MailParts.qml  1.2 s  (exit 0, 1 stderr line; a warning is a failure)
+      qml: FAIL: "Clear selection" is a small ghost button with key Esc
+
+tst_Overlays
+
+Upstream
+FAIL  tst_Overlays.qml  1.6 s  (exit 0, 9 stderr lines; a warning is a failure)
+      qml: FAIL: Tab moves to the destructive confirm, which names Ctrl Enter
+      qml: FAIL: Cancel shows no focus once it has none
+      qml: FAIL: a plain Enter never confirms a destructive dialog, got rejected
+      qml: FAIL: Tab stays inside the dialog
+      qml: FAIL: Ctrl Enter confirms, got rejected
+      qml: FAIL: a non-destructive confirm names Enter
+      qml: FAIL: Tab reaches the Close button, which names Esc
+      qml: FAIL: Tab order, got Subject,Message,To,To,Subject
+      qml: FAIL: Tab shows the focus
+
+PR
+FAIL  tst_Overlays.qml  1.6 s  (exit 0, 9 stderr lines; a warning is a failure)
+      qml: FAIL: Tab moves to the destructive confirm, which names Ctrl Enter
+      qml: FAIL: Cancel shows no focus once it has none
+      qml: FAIL: a plain Enter never confirms a destructive dialog, got rejected
+      qml: FAIL: Tab stays inside the dialog
+      qml: FAIL: Ctrl Enter confirms, got rejected
+      qml: FAIL: a non-destructive confirm names Enter
+      qml: FAIL: Tab reaches the Close button, which names Esc
+      qml: FAIL: Tab order, got Subject,Message,To,To,Subject
+      qml: FAIL: Tab shows the focus
+
+tst_ReaderGlide
+
+Upstream
+FAIL  tst_ReaderGlide.qml  1.0 s  (exit 0, 1 stderr line; a warning is a failure)
+      qml: FAIL: step 5 (the page at rest): the content ends where the clamp put it: 792, got 992
+
+PR
+FAIL  tst_ReaderGlide.qml  1.1 s  (exit 0, 1 stderr line; a warning is a failure)
+      qml: FAIL: step 5 (the page at rest): the content ends where the clamp put it: 792, got 992
+
+tst_Sidebar
+
+Upstream
+FAIL  tst_Sidebar.qml  5.5 s  (exit 0, 3 stderr lines; a warning is a failure)
+      qml: FAIL: Work's group has an open head
+      qml: FAIL: a control to press
+      qml: FAIL: step 8 (the head hides Work's folders): timed out
+
+PR
+FAIL  tst_Sidebar.qml  5.6 s  (exit 0, 3 stderr lines; a warning is a failure)
+      qml: FAIL: Work's group has an open head
+      qml: FAIL: a control to press
+      qml: FAIL: step 8 (the head hides Work's folders): timed out
+
+ci: fmt: passed in 1 s
+hb: 50 tests, 5 failed, 80 s with 3 at once; slowest: tst_AttachmentCache 13 s, tst_ListPaneEdits 10 s, tst_ThreadFold 7 s, tst_FontChoice 7 s, tst_Sidebar 6 s
+hb: FLAKY tst_AttachmentCache.qml (failed with the others, passed alone)
+hb: FLAKY tst_FontChoice.qml (failed with the others, passed alone)
+hb: FLAKY tst_ReaderKeys.qml (failed with the others, passed alone)
+hb: FLAKY tst_Slice3.qml (failed with the others, passed alone)
+hb: QUARANTINED tst_ThreadFold.qml failed (docs/ci.md: it fails no run until it is fixed)
+hb: FAIL tst_CalendarMonthOverflow.qml
+hb: FAIL tst_MailParts.qml
+hb: FAIL tst_Overlays.qml
+hb: FAIL tst_ReaderGlide.qml
+hb: FAIL tst_Sidebar.qml
+ci: qml: FAILED (exit 1) in 81 s

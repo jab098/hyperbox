@@ -1,0 +1,5 @@
+tst_Scrolling.qml 0 5.3
+qml: FAIL: macOS stops at ScrollEnd, got 4292.042995537043 extra px
+qml: FAIL: macOS stops at ScrollEnd, got 4763.20042145935 extra px
+tst_WheelInput.qml 0 1.3
+qml: FAIL: the reader stops at ScrollEnd, got 402 extra px
